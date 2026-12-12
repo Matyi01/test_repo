@@ -1,4 +1,4 @@
-elso sor
+feature verzio
 masodik sor
 harmadik sor
 negyedik sor
