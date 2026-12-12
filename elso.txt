@@ -1,4 +1,4 @@
-elso sor
+main sor
 masodik sor
 harmadik sor
 negyedik sor
